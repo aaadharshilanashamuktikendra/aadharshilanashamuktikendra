@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aadharshila Nasha Mukti Kendra — compassionate support for recovery and a healthier future.">
+  <title>Aadharshila Nasha Mukti Kendra | A New Beginning</title>
+  <style>
+    :root{--green:#176b50;--green2:#23845f;--ink:#18332b;--muted:#60746c;--cream:#f7faf6;--line:#e1ebe4;--gold:#e8bd70}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--green);line-height:1.15}
+    .mark{width:44px;height:44px;border-radius:14px;background:var(--green);color:white;display:grid;place-items:center;font-size:23px}
+    .brand small{display:block;font-size:11px;letter-spacing:1.3px;color:var(--muted);font-weight:700;margin-top:4px}
+    nav{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:700;color:#39564b}nav a:hover{color:var(--green2)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;background:var(--green);color:white;font-weight:700;border:0;cursor:pointer}
+    .btn:hover{background:#10563f}.btn.light{background:white;color:var(--green);border:1px solid var(--line)}
+    .hero{background:linear-gradient(110deg,#f2f8f2 0%,#f7faf6 55%,#eaf4eb 100%);padding:76px 0 68px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:46px;align-items:center}
+    .eyebrow{color:var(--green2);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    h1{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-1.8px;margin:16px 0 18px;color:#153c2e}
+    .lead{font-size:18px;color:#526b60;max-width:580px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .hero-photo{width:100%;height:390px;object-fit:cover;border-radius:28px;box-shadow:0 20px 50px #18332b20}
+    section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head h2{font-size:clamp(28px,3.5vw,40px);line-height:1.15;margin:10px 0;color:#173e30}
+    .section-head p{color:var(--muted);margin:0}
+    .about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:center}
+    .about-photo{width:100%;height:320px;object-fit:cover;border-radius:26px}
+    .about-copy h2{font-size:38px;line-height:1.15;margin:12px 0}.about-copy p{color:var(--muted)}
+    .note{border-left:4px solid var(--gold);padding:12px 16px;background:#fff8e9;border-radius:0 12px 12px 0;color:#6e5b38;font-size:14px;margin-top:20px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:20px;padding:25px;background:white;box-shadow:0 8px 26px #18332b08}
+    .icon{width:48px;height:48px;border-radius:15px;background:#eaf4eb;display:grid;place-items:center;font-size:23px;margin-bottom:16px}
+    .card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:15px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:24px;border-radius:18px;background:#f5f9f5}.num{font-size:13px;color:var(--green2);font-weight:800;letter-spacing:1px}
+    .step h3{margin:8px 0}.step p{margin:0;color:var(--muted);font-size:15px}
+    .gallery{background:#f7faf6}.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .gallery figure{margin:0;background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #18332b0b}
+    .gallery img{display:block;width:100%;height:245px;object-fit:cover;transition:transform .25s}.gallery figure:hover img{transform:scale(1.035)}
+    .gallery figcaption{padding:12px 15px;font-weight:700;color:#36594a;font-size:14px}
+    .contact{background:#153f30;color:white}.contact .section-head h2,.contact .section-head p{color:white}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .contact-panel{padding:28px;border:1px solid #ffffff30;border-radius:20px;background:#ffffff0c}.contact-panel h3{margin-top:0}
+    .contact-panel p{color:#d5e6db}.contact-link{display:block;padding:12px 0;border-bottom:1px solid #ffffff25}
+    footer{padding:24px 0;background:#103326;color:#d0e0d6;font-size:13px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .small{font-size:12px;color:#d0e0d6}
+    @media(max-width:800px){nav{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:52px 0}.hero-photo{height:290px}.cards,.steps,.gallery-grid{grid-template-columns:1fr 1fr}.about-photo{height:240px}.nav{min-height:68px}}
+    @media(max-width:520px){.gallery-grid{grid-template-columns:1fr}.gallery img{height:230px}.cards,.steps{grid-template-columns:1fr}.brand{font-size:14px}.brand small{font-size:9px}.mark{width:38px;height:38px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="mark">✦</span><span>AADHARSHILA<small>NASHA MUKTI KENDRA</small></span></a>
+    <nav><a href="#home">Home</a><a href="#about">About</a><a href="#support">Our Support</a><a href="#gallery">Gallery</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Care • Support • A fresh start</div>
+        <h1>A new beginning starts with one step.</h1>
+        <p class="lead">At <strong>Aadharshila Nasha Mukti Kendra</strong>, we believe every person deserves dignity, understanding and the opportunity to move towards a healthier life.</p>
+        <div class="actions"><a class="btn" href="#contact">Contact our team</a><a class="btn light" href="#about">Learn about us</a></div>
+        <p style="font-size:13px;color:#71847a;margin-top:18px">आपकी बेहतर ज़िंदगी की ओर एक नई शुरुआत।</p>
+      </div>
+      <img class="hero-photo" src="images/group-session.webp" alt="People attending a group session at the centre">
+    </div>
+  </section>
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <img class="about-photo" src="images/meditation-session.webp" alt="Participants taking part in a meditation session">
+      <div class="about-copy">
+        <div class="eyebrow">About Aadharshila</div>
+        <h2>Support that begins with understanding.</h2>
+        <p>Aadharshila Nasha Mukti Kendra is committed to creating a respectful and supportive environment for individuals and families affected by substance use.</p>
+        <p>Recovery is a personal journey. We aim to listen without judgement, share clear information and help people understand the support options available to them.</p>
+        <div class="note">Please add only verified details about your centre, staff qualifications, registrations, facilities and treatment services before publishing.</div>
+      </div>
+    </div>
+  </section>
+  <section id="support">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">How we can help</div><h2>Support for individuals and families</h2><p>Update these descriptions to match the services your centre actually provides.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">🤝</div><h3>Personal guidance</h3><p>A respectful first conversation to understand concerns and discuss possible next steps.</p></article>
+        <article class="card"><div class="icon">🧠</div><h3>Counselling support</h3><p>Information about counselling and emotional support options, based on individual needs.</p></article>
+        <article class="card"><div class="icon">👨‍👩‍👧</div><h3>Family guidance</h3><p>Helping families learn how to communicate supportively and find appropriate help.</p></article>
+      </div>
+    </div>
+  </section>
+  <section id="gallery" class="gallery">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Moments at our centre</div><h2>Our Photo Gallery</h2><p>Glimpses of group activities, yoga, meditation and time spent together.</p></div>
+      <div class="gallery-grid">
+        <figure><img src="images/celebration.webp" alt="A celebration at the centre" loading="lazy"><figcaption>Celebrations and togetherness</figcaption></figure>
+        <figure><img src="images/group-session.webp" alt="Group meeting at the centre" loading="lazy"><figcaption>Group sessions</figcaption></figure>
+        <figure><img src="images/counselling-session.webp" alt="Participants in a group discussion" loading="lazy"><figcaption>Group discussion</figcaption></figure>
+        <figure><img src="images/community-moment.webp" alt="People together at the centre" loading="lazy"><figcaption>Community moments</figcaption></figure>
+        <figure><img src="images/yoga-session.webp" alt="Participants practising yoga" loading="lazy"><figcaption>Yoga and wellness</figcaption></figure>
+        <figure><img src="images/meditation-session.webp" alt="Participants practising meditation" loading="lazy"><figcaption>Meditation and mindfulness</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section id="approach" class="about">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">A thoughtful approach</div><h2>Every journey deserves respect</h2><p>We believe that clear information, compassion and appropriate professional care matter.</p></div>
+      <div class="steps">
+        <div class="step"><div class="num">01 / LISTEN</div><h3>Start a conversation</h3><p>Reach out to discuss your questions in a private and respectful way.</p></div>
+        <div class="step"><div class="num">02 / UNDERSTAND</div><h3>Explore the options</h3><p>Understand available services and whether an assessment by a qualified clinician is needed.</p></div>
+        <div class="step"><div class="num">03 / PLAN</div><h3>Take an informed step</h3><p>Make a plan with appropriate professional guidance and family support where suitable.</p></div>
+      </div>
+      <p style="text-align:center;color:#71847a;font-size:13px;margin-top:24px">Medical assessment, detoxification and treatment should be provided or supervised by appropriately qualified healthcare professionals.</p>
+    </div>
+  </section>
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow" style="color:#b9dfc5">Contact</div><h2>We're here to listen.</h2><p>Contact Aadharshila Nasha Mukti Kendra to ask questions or learn about the services available.</p></div>
+      <div class="contact-grid">
+        <div class="contact-panel">
+          <h3>Get in touch</h3>
+          <a class="contact-link" href="tel:+918475877721">📞 Phone: 08475877721</a>
+          <a class="contact-link" href="https://wa.me/917895963437" target="_blank" rel="noopener">💬 WhatsApp: +91 7895963437</a>
+          <div class="contact-link">📍 Address: Shimla Bypass Road, Dehradun</div>
+          <p class="small">Please confirm these contact details and add the complete address before publishing.</p>
+        </div>
+        <div class="contact-panel">
+          <h3>For families</h3>
+          <p>Taking the first step can feel difficult. You can contact us to ask about the centre, understand the process and discuss whether our services may be appropriate.</p>
+          <p><strong>In an urgent medical emergency, contact local emergency services or go to the nearest hospital.</strong></p>
+          <a class="btn light" href="#home">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Aadharshila Nasha Mukti Kendra</span><span>Respect • Compassion • Hope</span></div></footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
